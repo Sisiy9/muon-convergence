@@ -1,0 +1,20 @@
+{
+  "model_params": 164864,
+  "seed": 11,
+  "method": "ns",
+  "n_train": 892315,
+  "n_val": 111539,
+  "n_test": 111540,
+  "test_targets": 111488,
+  "steps": 2000,
+  "batch": 8,
+  "context": 128,
+  "adam_lr": 0.001,
+  "muon_lr": 0.01,
+  "hidden_shrink": 1e-05,
+  "torch_version": "2.7.1+cpu",
+  "initial_model": "ca7b930eb927a8221648c744592db3ec3ae2d9565e91ace6ebdea49507b6746c",
+  "batch_indices": "d43508ee9c5348f0d86315d7b84ebadb50c17d16fd6e57a68d6f55f01a58bfae",
+  "test_ce": 1.974544148220671,
+  "cpu_train_s": 132.53578566500005
+}
