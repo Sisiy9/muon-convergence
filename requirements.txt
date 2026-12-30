@@ -1,0 +1,4 @@
+# Reference environment: Python 3.12.16, CPU
+numpy==2.3.5
+torch==2.7.1
+matplotlib==3.10.8
