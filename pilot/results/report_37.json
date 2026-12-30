@@ -1,0 +1,69 @@
+{
+  "python": "3.12.16",
+  "torch": "2.7.1+cpu",
+  "cuda_runtime": null,
+  "cuda_available": false,
+  "nvidia_smi": "nvidia-smi unavailable",
+  "settings": {
+    "cpu": true,
+    "train": true,
+    "batch": 8,
+    "context": 128,
+    "steps": 300,
+    "every": 25,
+    "threads": 1,
+    "seeds": [
+      37
+    ],
+    "methods": [
+      "adamw",
+      "ns",
+      "svd"
+    ],
+    "q": 5,
+    "beta": 0.95,
+    "muon_lr": 0.01,
+    "adam_lr": 0.001
+  },
+  "dataset": "tinyshakespeare",
+  "results": [
+    {
+      "method": "adamw",
+      "seed": 37,
+      "params": 821760,
+      "initial_weights": "a3a5998fe3f0e924",
+      "steps": 300,
+      "initial_train_loss": 4.149073600769043,
+      "last_batch_loss": 2.499119520187378,
+      "validation_loss": 2.4213435649871826,
+      "training_seconds": 50.4076,
+      "tokens": 307200
+    },
+    {
+      "method": "ns",
+      "seed": 37,
+      "params": 821760,
+      "initial_weights": "a3a5998fe3f0e924",
+      "steps": 300,
+      "initial_train_loss": 4.149073600769043,
+      "last_batch_loss": 2.480053186416626,
+      "validation_loss": 2.3858773708343506,
+      "training_seconds": 70.0094,
+      "tokens": 307200
+    },
+    {
+      "method": "svd",
+      "seed": 37,
+      "params": 821760,
+      "initial_weights": "a3a5998fe3f0e924",
+      "steps": 300,
+      "initial_train_loss": 4.149073600769043,
+      "last_batch_loss": 2.2486019134521484,
+      "validation_loss": 2.1891536712646484,
+      "training_seconds": 71.6375,
+      "tokens": 307200
+    }
+  ],
+  "device": "cpu",
+  "status": "PASS"
+}
